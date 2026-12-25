@@ -1,5 +1,9 @@
 # SPANWRIGHT — no bridge exists until you build it
 
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/junod1908/spanwright/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/junod1908/spanwright/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
 An open-world game about twelve floating islands with **no roads between
 them**. Every bridge in this sky is one you planned, paid for segment by
 segment, and laid plank by plank — and once finished it stays: a permanent

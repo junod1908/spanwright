@@ -39,6 +39,9 @@ export function buildPart(player, inv, partId) {
   }
   inv.timber -= part.cost.timber; inv.rope -= part.cost.rope;
   player.raft.parts[partId] = true;
+  // Fitting the kite grows the tank: grant the new headroom at once, so
+  // the part is useful the moment it is built, not only after a refill.
+  if (partId === 'kite') player.charge = Math.min(maxCharge(player), player.charge + 40);
   return { ok: true, part };
 }
 export function nextPart(player) {
